@@ -1,0 +1,6 @@
+Welcome to the Panda wiki!
+My role in the group work is System Analyst.
+The team members was formed last week. Therefore, the exact responsibilities are not yet approved nut generally these are my responsibilities: 
+1. Analyse the system specification and come up with a list of requirements and possible design plan design.  
+2. Creating use case , Class and ER diagrams. 
+3. Writing test plans to check the correctness of the system. 
